@@ -1,6 +1,8 @@
 import oHolyNightImg from "@/assets/o-holy-night.jpg";
 import angelsWeHaveHeardOnHighImg from "@/assets/angels_we_have_heard_on_high.webp";
 import oLittleTownOfBethlehemImg from "@/assets/o_little_town_of_bethlehem.webp";
+import oComeEmmanuelImg from "@/assets/o_come_emmanuel.webp";
+import silentNightImg from "@/assets/silent_night.webp";
 import walkingCedarImg from "@/assets/walking_on_water-western_red_cedar.webp";
 import deepWatersFrontImg from "@/assets/deep_waters-satin.webp";
 import shatteredCedarSatinImg from "@/assets/shattered_not_broken_satin.webp";
@@ -11,8 +13,8 @@ export const CEDAR_CROSS_OPTIONS = [
   { id: "o-holy-night", name: "O Holy Night", preview: oHolyNightImg },
   { id: "angels-we-have-heard", name: "Angels We Have Heard on High", preview: angelsWeHaveHeardOnHighImg },
   { id: "o-little-town", name: "O Little Town of Bethlehem", preview: oLittleTownOfBethlehemImg },
-  { id: "o-come-emmanuel", name: "O Come, O Come, Emmanuel" },
-  { id: "silent-night", name: "Silent Night" },
+  { id: "o-come-emmanuel", name: "O Come, O Come, Emmanuel", preview: oComeEmmanuelImg },
+  { id: "silent-night", name: "Silent Night", preview: silentNightImg },
 ] as const;
 
 export const CEDAR_SIZES = [

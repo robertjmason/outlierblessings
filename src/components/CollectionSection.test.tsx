@@ -4,7 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import CollectionSection from "./CollectionSection";
 
 describe("CollectionSection", () => {
-  it("renders Reason for the Season section with the three Christmas crosses", () => {
+  it("renders Reason for the Season section with the Christmas crosses", () => {
     render(
       <MemoryRouter>
         <CollectionSection />
@@ -29,6 +29,14 @@ describe("CollectionSection", () => {
     expect(within(seasonSection).getByRole("link", { name: /Angels We Have Heard on High/i })).toHaveAttribute(
       "href",
       "/product/angels-we-have-heard-on-high"
+    );
+    expect(within(seasonSection).getByRole("link", { name: /Silent Night/i })).toHaveAttribute(
+      "href",
+      "/product/silent-night"
+    );
+    expect(within(seasonSection).getByRole("link", { name: /O Come, O Come, Emmanuel/i })).toHaveAttribute(
+      "href",
+      "/product/o-come-emmanuel"
     );
   });
 });

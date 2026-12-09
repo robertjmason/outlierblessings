@@ -1,9 +1,10 @@
-import santoriniImg from "@/assets/santorini.png";
+import santoriniImg from "@/assets/santorini.webp";
 import redeemedImg from "@/assets/redeemed.jpg";
 import oHolyNightImg from "@/assets/o-holy-night.jpg";
 import oLittleTownOfBethlehemImg from "@/assets/o_little_town_of_bethlehem.webp";
 import angelsWeHaveHeardOnHighImg from "@/assets/angels_we_have_heard_on_high.webp";
 import silentNightImg from "@/assets/silent_night.webp";
+import oComeEmmanuelImg from "@/assets/o_come_emmanuel.webp";
 import shatteredImg from "@/assets/shattered1.png";
 import shatteredCedarSatinImg from "@/assets/shattered_not_broken_satin.webp";
 
@@ -264,6 +265,22 @@ Like every cross I make, this one carries a mustard seed on the back, set just b
 
 Sleep in heavenly peace.`,
     image: silentNightImg,
+    availability: 'Available in 10" and 14".',
+  },
+  {
+    id: "o-come-emmanuel",
+    name: "O Come, O Come, Emmanuel",
+    slug: "o-come-emmanuel",
+    collection: "reason-for-the-season",
+    verse: "“The virgin will conceive and give birth to a son, and they will call him Emmanuel” (which means “God with us”). Matthew 1:23",
+    description: `For generations, people waited in the dark, longing for a promise to be kept. And when the moment finally arrived, God didn't stay far away—He came near, resting in a humble manger beneath the light of a star.
+
+This cross holds that promise in cedar and engraved detail: the star radiating from above, the newborn Savior nestled in the hay, and the name that changes everything—Emmanuel, God with us. Not distant, not unreachable, but right here in the middle of our lives.
+
+Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that even the smallest faith is met by a God who comes close.
+
+God with us.`,
+    image: oComeEmmanuelImg,
     availability: 'Available in 10" and 14".',
   },
 ];

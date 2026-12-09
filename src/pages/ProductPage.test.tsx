@@ -110,6 +110,16 @@ describe("ProductPage", () => {
     expect(screen.getByAltText("Angels We Have Heard on High")).toBeInTheDocument();
   });
 
+  it("renders O Come, O Come, Emmanuel with copy, verse, and single image", () => {
+    renderProductPage("o-come-emmanuel");
+
+    expect(screen.getByRole("heading", { level: 1, name: "O Come, O Come, Emmanuel" })).toBeInTheDocument();
+    expect(screen.getByText(/Matthew 1:23/i)).toBeInTheDocument();
+    expect(screen.getByText(/God with us\./i)).toBeInTheDocument();
+    expect(screen.getByText(/Available in 10" and 14"\./i)).toBeInTheDocument();
+    expect(screen.getByAltText("O Come, O Come, Emmanuel")).toBeInTheDocument();
+  });
+
   it("renders Product Not Found for unknown slug", () => {
     renderProductPage("unknown-cross");
 

@@ -68,7 +68,7 @@ const ProductPage = () => {
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-auto"
+                    className="w-full aspect-[3/4] object-cover object-center"
                   />
                 </div>
               )}
@@ -119,20 +119,22 @@ const ProductPage = () => {
                   <Link
                     key={p.id}
                     to={`/product/${p.slug}`}
-                    className="card-product group block"
+                    className="card-product group block h-full"
                   >
-                    <div className="overflow-hidden bg-navy/5">
-                      <img
-                        src={p.image}
-                        alt={p.name}
-                        className="w-full h-auto transition-transform duration-700 group-hover:scale-105"
-                      />
-                    </div>
-                    <div className="p-4 text-center">
-                      <h3 className="font-serif text-lg text-foreground">
-                        {p.name}
-                      </h3>
-                    </div>
+                    <article className="flex flex-col h-full">
+                      <div className="overflow-hidden bg-navy/5">
+                        <img
+                          src={p.image}
+                          alt={p.name}
+                          className="w-full aspect-[3/4] object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                        />
+                      </div>
+                      <div className="p-4 text-center flex-1 flex items-center justify-center">
+                        <h3 className="font-serif text-lg text-foreground">
+                          {p.name}
+                        </h3>
+                      </div>
+                    </article>
                   </Link>
                 ))}
               </div>

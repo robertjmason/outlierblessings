@@ -110,7 +110,7 @@ export const CrossImageSlideshow: React.FC<CrossImageSlideshowProps> = ({
         <img
           src={single.src}
           alt={single.alt || title}
-          className="w-full h-auto object-cover"
+          className="w-full aspect-[3/4] object-cover object-center"
         />
       </div>
     );
@@ -138,7 +138,7 @@ export const CrossImageSlideshow: React.FC<CrossImageSlideshowProps> = ({
                 aria-roledescription="slide"
                 aria-label={`${idx + 1} of ${normalizedImages.length}: ${img.title || title}`}
               >
-                <div className="relative aspect-square md:aspect-[4/5] w-full overflow-hidden flex items-center justify-center bg-navy/5">
+                <div className="relative aspect-[3/4] w-full overflow-hidden flex items-center justify-center bg-navy/5">
                   <img
                     src={img.src}
                     alt={img.alt || `${title} - slide ${idx + 1}`}
