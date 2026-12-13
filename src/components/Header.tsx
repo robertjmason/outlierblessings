@@ -36,7 +36,7 @@ const Header = () => {
               Collection
             </a>
             <Link to="/about-the-artist" className="link-elegant text-sm uppercase">
-              About the Artist
+              About the Artists
             </Link>
           </div>
 
@@ -67,7 +67,7 @@ const Header = () => {
                 </SheetClose>
                 <SheetClose asChild>
                   <Link to="/about-the-artist" className="link-elegant text-sm uppercase">
-                    About the Artist
+                    About the Artists
                   </Link>
                 </SheetClose>
               </nav>
