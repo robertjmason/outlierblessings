@@ -104,6 +104,23 @@ const AboutArtist = () => {
                       little secret.
                     </p>
 
+                    <div className="space-y-2">
+                      <p className="text-body text-lg leading-relaxed">
+                        Hidden in every cross is a single mustard seed. Lying in the ICU fighting
+                        for her life, TK had nothing left to hold on to but faith the size of a
+                        mustard seed, and it was enough. She places one in every cross so it can
+                        carry you too.
+                      </p>
+                      <blockquote className="border-l-2 border-gold pl-4 italic text-muted-foreground font-serif text-sm leading-relaxed">
+                        &ldquo;Truly I tell you, if you have faith as small as a mustard seed, you
+                        can say to this mountain, &lsquo;Move from here to there,&rsquo; and it will
+                        move. Nothing will be impossible for you.&rdquo;
+                        <footer className="not-italic text-xs mt-1 font-sans text-muted-foreground">
+                          Matthew 17:20 NIV
+                        </footer>
+                      </blockquote>
+                    </div>
+
                     <p className="text-body text-lg leading-relaxed">
                       No two pieces of wood are alike, and I never know what a knot will do. Each cross
                       turns out the way God intended, knots and all. As I work, I pray over every single

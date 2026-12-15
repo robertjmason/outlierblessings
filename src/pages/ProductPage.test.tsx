@@ -120,6 +120,16 @@ describe("ProductPage", () => {
     expect(screen.getByAltText("O Come, O Come, Emmanuel")).toBeInTheDocument();
   });
 
+  it("renders the mustard seed blurb linking to About the Artists on cross pages", () => {
+    renderProductPage("how-great-thou-art");
+
+    expect(
+      screen.getByText(/Like every cross we make, this one has a single mustard seed hidden inside, a reminder that a little faith is enough\./i)
+    ).toBeInTheDocument();
+    const link = screen.getByRole("link", { name: /About the Artists page/i });
+    expect(link).toHaveAttribute("href", "/about-the-artist");
+  });
+
   it("renders Product Not Found for unknown slug", () => {
     renderProductPage("unknown-cross");
 

@@ -90,6 +90,20 @@ const ProductPage = () => {
                 {product.description}
               </div>
 
+              <div className="border-t border-b border-border py-6 mb-8">
+                <p className="text-body text-base leading-relaxed">
+                  Like every cross we make, this one has a single mustard seed hidden inside, a
+                  reminder that a little faith is enough. Read why on our{" "}
+                  <Link
+                    to="/about-the-artist"
+                    className="underline decoration-gold underline-offset-4 text-foreground hover:text-primary transition-colors"
+                  >
+                    About the Artists page
+                  </Link>
+                  .
+                </p>
+              </div>
+
               <p className="font-sans text-muted-foreground mb-10">
                 {product.availability}
               </p>

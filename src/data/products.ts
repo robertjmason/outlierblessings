@@ -70,8 +70,6 @@ This cross holds that moment. Waves underneath, resin still moving. Glass shatte
 
 The sea is loud. Relentless. It can look unstoppable from where you're standing. But the psalmist isn't impressed by it. He's seen something louder.
 
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that a little faith is enough to stand in any storm.
-
 That's the whole message here. Your storm might be real. It might be crashing right now. But it's not the loudest thing in the room.
 
 He is.`,
@@ -90,8 +88,6 @@ This cross is poured with ocean waves from end to end, deep blue at the top roll
 But God never promised we'd go around the water. He promised we'd go through it, and that we wouldn't go alone.
 
 "When you pass through the waters, I will be with you; and when you pass through the rivers, they will not sweep over you." Isaiah 43:2
-
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that even the smallest faith holds when the water is deep.
 
 The waters may be deep. He is deeper still.`,
     image: deepWatersFrontImg,
@@ -213,8 +209,6 @@ Fix your eyes above the waves. Not on them. That's how you keep walking.`,
 
 I love this cross because it holds the whole story in one place. Every time I engrave it, I think about how God chose the quietest, humblest spot on earth to do the biggest thing He has ever done.
 
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that the greatest gift came wrapped in something small.
-
 Fall on your knees. He is here.`,
     image: oHolyNightImg,
     availability: 'Available in 10" and 14".',
@@ -228,8 +222,6 @@ Fall on your knees. He is here.`,
     description: `Bethlehem was a small town. Nobody expected anything big to happen there. And then one night, a star stopped right over it.
 
 This cross captures that moment. The star shining down, the windows glowing with candlelight, a whole town about to wake up to the greatest news in history. God loves to do big things in small places. He still does.
-
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that God starts His biggest stories with the smallest beginnings.
 
 Unto us a child is born.`,
     image: oLittleTownOfBethlehemImg,
@@ -245,8 +237,6 @@ Unto us a child is born.`,
 
 That's my favorite part of this story. God didn't send the announcement to a palace. He sent it to the field. Look at the shepherd at the bottom of this cross, pointing up. That's what this cross is for: a reminder to look up, because good news is coming, even for you.
 
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that a little faith is enough to hear heaven sing.
-
 Glory to God in the highest.`,
     image: angelsWeHaveHeardOnHighImg,
     availability: 'Available in 10" and 14".',
@@ -261,8 +251,6 @@ Glory to God in the highest.`,
 
 This cross captures that tender, sacred moment. Every line is engraved into cedar with care, holding the promise spoken before His birth: that He would be called Jesus, and He would save His people.
 
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that even in the quietest moments, God is doing something extraordinary.
-
 Sleep in heavenly peace.`,
     image: silentNightImg,
     availability: 'Available in 10" and 14".',
@@ -276,8 +264,6 @@ Sleep in heavenly peace.`,
     description: `For generations, people waited in the dark, longing for a promise to be kept. And when the moment finally arrived, God didn't stay far away—He came near, resting in a humble manger beneath the light of a star.
 
 This cross holds that promise in cedar and engraved detail: the star radiating from above, the newborn Savior nestled in the hay, and the name that changes everything—Emmanuel, God with us. Not distant, not unreachable, but right here in the middle of our lives.
-
-Like every cross I make, this one carries a mustard seed on the back, set just beneath the verse, a reminder that even the smallest faith is met by a God who comes close.
 
 God with us.`,
     image: oComeEmmanuelImg,
