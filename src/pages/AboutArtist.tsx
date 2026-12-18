@@ -111,11 +111,11 @@ const AboutArtist = () => {
                         mustard seed, and it was enough. She places one in every cross so it can
                         carry you too.
                       </p>
-                      <blockquote className="border-l-2 border-gold pl-4 italic text-muted-foreground font-serif text-sm leading-relaxed">
+                      <blockquote className="text-center italic text-muted-foreground font-serif text-base leading-relaxed pt-2">
                         &ldquo;Truly I tell you, if you have faith as small as a mustard seed, you
                         can say to this mountain, &lsquo;Move from here to there,&rsquo; and it will
                         move. Nothing will be impossible for you.&rdquo;
-                        <footer className="not-italic text-xs mt-1 font-sans text-muted-foreground">
+                        <footer className="not-italic text-sm mt-1 font-sans text-muted-foreground">
                           Matthew 17:20 NIV
                         </footer>
                       </blockquote>
